@@ -1,0 +1,85 @@
+no,part,file,material,orientation,supports,grams,size,status
+1,N20_clamp_R,Pro_N20_clamp_R.stl,PLA Pro,top face down,none,4.0,30.4x27.8x8.3,rev C.12 (310): curved corner relief + C.11 wheel-side face recessed 0.7 outside r7.5 (tyre clearance)
+2,N20_clamp_L,Pro_N20_clamp_L.stl,PLA Pro,top face down,none,4.0,30.4x27.8x8.3,rev C.12 (310): curved corner relief + C.11 wheel-side face recessed 0.7 outside r7.5 (tyre clearance)
+5,Spring_rod_L,Pro_Spring_rod_L.stl,PLA Pro,lying on its flat,none,1.0,39.4x6x5.4,
+6,Spring_rod_R,Pro_Spring_rod_R.stl,PLA Pro,lying on its flat,none,1.0,39.4x6x5.4,
+7,Filter_grid_back,Pro_Filter_grid_back.stl,PLA Pro,flat,"none, brim 3 mm",1.0,98x33.8x0.8,
+8,Filter_grid_front,Pro_Filter_grid_front.stl,PLA Pro,flat,"none, brim 3 mm",1.0,98x33.8x0.8,
+9,Key_kw_rear,Pro_Key_kw_rear.stl,PLA Pro,lying on its flat end (9.7 mm tall) - NOT upright,"none, 3 mm brim",1.1,28.4x10.2x5.6,"rev C.9 (307): side faces +0.25 - pocket gap was 0.38 per side, now 0.13 - reprint"
+10,Key_kw_left,Pro_Key_kw_left.stl,PLA Pro,lying on its FLAT outer face (3.3 mm tall),none,1.3,28.4x16.44x3.34,"rev C.8 (306): side faces +0.22 (3.34 x 16.4) - the C.2 key was loose (0.35 gap per side, now 0.13) - reprint"
+11,Key_kw_right,Pro_Key_kw_right.stl,PLA Pro,lying on its FLAT outer face (3.3 mm tall),none,1.3,28.4x16.44x3.34,rev C.8 (306): side faces +0.22 (3.34 x 16.4) - tighter fit - reprint
+12,BO_pegs_R x4,Pro_BO_pegs_R_x4.stl,PLA Pro,as drawn (bottom down),none,0.7,64.6x44.9x22.8,
+13,BO_pegs_L x4,Pro_BO_pegs_L_x4.stl,PLA Pro,as drawn (bottom down),none,0.7,64.6x41.6x22.8,
+14,Key_kw_front,Pro_Key_kw_front.stl,PLA Pro,lying on its flat end (9.7 mm tall),"none, 3 mm brim",0.5,12.8x10.2x5.6,"rev C.9 (307): side faces +0.25 - pocket gap was 0.38 per side since the 299 pocket rebuild, now 0.13 - reprint"
+15,Clip_fy_R1,Pro_Clip_fy_R1.stl,PLA Pro,on its side,none,0.3,9.1x8x7,
+16,Clip_fy_R2,Pro_Clip_fy_R2.stl,PLA Pro,on its side,none,0.3,9.1x8x7,
+17,Clip_fy_L1,Pro_Clip_fy_L1.stl,PLA Pro,on its side,none,0.3,9.1x8x7,
+18,Clip_fy_L2,Pro_Clip_fy_L2.stl,PLA Pro,on its side,none,0.3,9.1x8x7,
+19,Hinge_pin_R,Pro_Hinge_pin_R.stl,PLA Pro,as drawn (bottom down),none,0.3,23.9x6.5x5,
+20,Hinge_pin_L,Pro_Hinge_pin_L.stl,PLA Pro,as drawn (bottom down),none,0.3,23.9x6.5x5,
+21,Sonar_pin_L,Pro_Sonar_pin_L.stl,PLA Pro,flip upside down,none,0.3,29.6x7x7,
+22,Sonar_pin_R,Pro_Sonar_pin_R.stl,PLA Pro,flip upside down,none,0.3,29.6x7x7,
+23,Key_kx_mid,Pro_Key_kx_mid.stl,PLA Pro,as drawn (bottom down),none,0.2,9.7x6.7x3.8,rev C.10 (308): side faces +0.07 - snug press fit (gap 0.14 -> 0.07) - reprint
+24,Key_ky_L35,Pro_Key_ky_L35.stl,PLA Pro,as drawn (bottom down),none,0.2,9.7x6.7x3.8,rev C.10 (308): side faces +0.07 - snug press fit (gap 0.14 -> 0.07) - reprint
+25,Key_ky_R35,Pro_Key_ky_R35.stl,PLA Pro,as drawn (bottom down),none,0.2,9.7x6.7x3.8,rev C.10 (308): side faces +0.07 - snug press fit (gap 0.14 -> 0.07) - reprint
+26,Key_ky_L64,Pro_Key_ky_L64.stl,PLA Pro,as drawn (bottom down),none,0.2,9.7x6.7x3.8,rev C.10 (308): side faces +0.07 - snug press fit (gap 0.14 -> 0.07) - reprint
+27,Key_ky_R64,Pro_Key_ky_R64.stl,PLA Pro,as drawn (bottom down),none,0.2,9.7x6.7x3.8,rev C.10 (308): side faces +0.07 - snug press fit (gap 0.14 -> 0.07) - reprint
+28,Key_kx_front,Pro_Key_kx_front.stl,PLA Pro,as drawn (bottom down),none,0.2,9.7x6.7x3.8,rev C.10 (308): side faces +0.07 - snug press fit (gap 0.14 -> 0.07) - reprint
+29,Cap_ESP32_1,Pro_Cap_ESP32_1.stl,PLA Pro,flip upside down,none,0.1,5x5x5,
+30,Cap_ESP32_2,Pro_Cap_ESP32_2.stl,PLA Pro,flip upside down,none,0.1,5x5x5,
+31,Cap_ESP32_3,Pro_Cap_ESP32_3.stl,PLA Pro,flip upside down,none,0.1,5x5x5,
+32,Cap_ESP32_4,Pro_Cap_ESP32_4.stl,PLA Pro,flip upside down,none,0.1,5x5x5,
+33,Cap_gyro_5,Pro_Cap_gyro_5.stl,PLA Pro,flip upside down,none,0.1,5x5x5,
+34,Cap_gyro_6,Pro_Cap_gyro_6.stl,PLA Pro,flip upside down,none,0.1,5x5x5,
+35,Key_TB6612_A,Pro_Key_TB6612_A.stl,PLA Pro,on its side,none,0.1,12.5x6x2.6,
+36,Key_TB6612_B,Pro_Key_TB6612_B.stl,PLA Pro,on its side,none,0.1,12.5x6x2.6,
+37,KW11_cap_R_in,Pro_KW11_cap_R_in.stl,PLA Pro,as drawn (bottom down),none,0.0,5x5x1.6,
+38,KW11_cap_R_out,Pro_KW11_cap_R_out.stl,PLA Pro,as drawn (bottom down),none,0.0,5x5x1.6,
+39,KW11_cap_L_in,Pro_KW11_cap_L_in.stl,PLA Pro,as drawn (bottom down),none,0.0,5x5x1.6,
+40,KW11_cap_L_out,Pro_KW11_cap_L_out.stl,PLA Pro,as drawn (bottom down),none,0.0,5x5x1.6,
+41,Cap_IR_1,Pro_Cap_IR_1.stl,PLA Pro,as drawn (bottom down),none,0.0,3.8x3.8x2.8,rev C.6: now pressed on the pins ABOVE the board
+42,Cap_IR_2,Pro_Cap_IR_2.stl,PLA Pro,as drawn (bottom down),none,0.0,3.8x3.8x2.8,rev C.6: now pressed on the pins ABOVE the board
+43,Cap_buck_1,Pro_Cap_buck_1.stl,PLA Pro,flip upside down,none,0.0,5x5x3.2,
+44,Cap_buck_2,Pro_Cap_buck_2.stl,PLA Pro,flip upside down,none,0.0,5x5x3.2,
+45,Suction_A_bin_duct_volute,Basic_Suction_A_bin_duct_volute.stl,PLA Basic,as drawn (flat bottom down),TREE supports,98.3,178.6x120x39,
+46,Floor1_FR,Basic_Floor1_FR.stl,PLA Basic,as drawn (floor down),none (short bridges),54.2,134x130.5x67.6,"rev C.5 (303): Key_kx_front pocket (behind the front castor) closed all round - was half open; C.2 (300): new thin side-key pocket closed all round, front key pocket rebuilt, battery slot 3 at the cell centre, pod pedestal z19.0, slivers fixed"
+47,Floor1_FL,Basic_Floor1_FL.stl,PLA Basic,as drawn (floor down),none (short bridges),54.0,134x130.5x67.6,"rev C.5 (303): Key_kx_front pocket (behind the front castor) closed all round - was half open; C.2 (300): new thin side-key pocket closed all round, front key pocket rebuilt, battery slot 3 at the cell centre, pod pedestal z19.0, slivers fixed"
+48,Floor1_RR,Basic_Floor1_RR.stl,PLA Basic,as drawn (floor down),none (short bridges),50.3,124.7x117x67.6,"rev C.7 (305): the 2 pod screws at the seam moved fully into this plate (y -12.3 / -12.8, full countersinks); cross-channel front wall opened x 68-76 for the pod foot; rear castor seat shim 0.5 (castor now touches the floor); C.4 (302): rear key mouth closed fully at the castor (z21-25, wall 0.65-2.1, castor flange overlaps 1.2 mm - trim flange); C.3 (301): wire exit slots in channel walls; C.2 (300): new thin side-key pocket + rear pocket closed again, pedestal z19.0, slivers fixed"
+49,Top_cover_FL,Basic_Top_cover_FL.stl,PLA Basic,upside down (roof on bed),none,52.9,159x125x54,rev C.17 (2 Dec): REPRINT. Roof raised 11 mm in total (flush with the bin lid top); turret hole widened to dia 49 for the sonar spacer
+50,Top_cover_FR,Basic_Top_cover_FR.stl,PLA Basic,upside down (roof on bed),none,51.4,159x125x54,rev C.17 (2 Dec): REPRINT. Roof raised 11 mm in total (flush with the bin lid top); turret hole widened to dia 49 for the sonar spacer
+51,Volute_bottom_motor_cup,Basic_Volute_bottom_motor_cup.stl,PLA Basic,upside down (flange on bed),TREE supports,37.5,106.4x96.9x33,
+52,Top_cover_RL,Basic_Top_cover_RL.stl,PLA Basic,upside down (roof on bed),none,41.6,120.6x92x54,rev C.17 (2 Dec): REPRINT. Roof raised 11 mm in total (flush with the bin lid top)
+53,Top_cover_RR,Basic_Top_cover_RR.stl,PLA Basic,upside down (roof on bed),none,40.8,120.6x92x54,rev C.17 (2 Dec): REPRINT. Roof raised 11 mm in total (flush with the bin lid top)
+54,Bin_lid,Basic_Bin_lid.stl,PLA Basic,flip upside down,none,29.5,110x88.5x13.6,"rev C.22b (9 Dec): REPRINT. Trapezium recess in each latch pocket, 2 mm deeper inward: floor z 85.0 from x 50.4, sloped wall to x 48.9 at the top, 0.5 mm rise at the edge. Needs the C.22b latches"
+54,Latch_R,Pro_Latch_R.stl,PLA Pro,on its side,none,1.6,30x13.8x11.9,"rev C.22b (9 Dec): REPRINT. Trapezium nose reaches ~4.5 mm into the lid; head is one solid block nose-to-column up to the tab top. 0.15 mm clamp seated, 0.6 mm click, free from 12 deg. Hinge pins as before"
+54,Latch_L,Pro_Latch_L.stl,PLA Pro,on its side,none,1.6,30x13.8x11.9,"rev C.22b (9 Dec): REPRINT. Trapezium nose reaches ~4.5 mm into the lid; head is one solid block nose-to-column up to the tab top. 0.15 mm clamp seated, 0.6 mm click, free from 12 deg. Hinge pins as before"
+55,Left_deck,Basic_Left_deck.stl,PLA Basic,as drawn,none,24.3,145x61.5x27,
+56,BO_seat_R,Basic_BO_seat_R.stl,PLA Basic,as drawn,none,20.5,68.1x50.2x16.4,
+57,Battery_lid,Basic_Battery_lid.stl,PLA Basic,"flat, ribs up",none,20.0,159.8x78.2x9.6,
+58,BO_seat_L,Basic_BO_seat_L.stl,PLA Basic,as drawn,none,20.6,68.1x50.2x16.4,rev C.14 (312): round stepped pocket under the seat (old BO locating-pin socket at x -56.6 y 116) filled - matches the right seat
+59,Suction_B_mouth_entry,Basic_Suction_B_mouth_entry.stl,PLA Basic,on its side,"TREE supports, brim",18.7,109.2x64.1x23.8,
+60,Bumper_L,Basic_Bumper_L.stl,PLA Basic,"upright, as drawn","none, 5 mm brim",18.2,130.4x114.4x34,
+61,Bumper_R,Basic_Bumper_R.stl,PLA Basic,"upright, as drawn","none, 5 mm brim",18.2,130.4x114.4x34,
+62,Inner_bin,Basic_Inner_bin.stl,PLA Basic,as drawn,none,17.8,96.2x67.9x33.4,
+63,BMS_plate,Basic_BMS_plate.stl,PLA Basic,flat side down,none,16.7,161x81x9.8,
+64,Pod_R,Basic_Pod_R.stl,PLA Basic,as drawn (feet down),none (short bridges),15.4,80x48.2x35.6,"rev C.12 (310): curved corner relief on the wheel-side face (down to x 93.2 at the corners); C.11 (309): wheel slot widened 18.5 -> 19.8 (motor-side face recessed 0.7 outside r7.5, outer arm pocket 0.7 deep r23.5) - tyre rubbed; C.7 (305): seam screw holes moved back fully onto the rear plate (x72.5 y-12.3, x90 y-12.8); foot extended back to y-15.6 / -16.6 (it forms the channel wall there); C (298): bridge +0.3 over channel cover, thin fins removed, cradle lip trimmed"
+65,Pod_L,Basic_Pod_L.stl,PLA Basic,as drawn (feet down),none (short bridges),15.4,80x48.2x35.6,"rev C.12 (310): curved corner relief on the wheel-side face (down to x 93.2 at the corners); C.11 (309): wheel slot widened 18.5 -> 19.8 (motor-side face recessed 0.7 outside r7.5, outer arm pocket 0.7 deep r23.5) - tyre rubbed; C.7 (305): seam screw holes moved back fully onto the rear plate (x72.5 y-12.3, x90 y-12.8); foot extended back to y-15.6 / -16.6 (it forms the channel wall there); C (298): bridge +0.3 over channel cover, thin fins removed, cradle lip trimmed"
+66,Brain_platform,Basic_Brain_platform.stl,PLA Basic,as drawn,none,14.6,141.8x54.4x27,
+67,Impeller_closed_D,Basic_Impeller_closed_D.stl,PLA Basic,"as drawn, same as your tested impeller",as your last impeller print,13.5,70x70x17.2,
+68,Servo_pillar v5,Basic_Servo_pillar_v5.stl,PLA Basic,base down,none (collar bridges),12.5,49.7x40.6x26.7,C.17: back to the ORIGINAL pillar (already printed) - not raised; the sonar spacer takes the height instead
+69,Dock_one_piece,Pro_Dock_one_piece.stl,PLA Pro,"flip upside down (frame top on the bed), turn 45 deg (157 x 157)",none,14.0,188x78.5x35.3,"rev C.15 (313): Dock_frame + Dock_beam_front_L/R merged into ONE part. 4 posts thickened (about 8-9 mm, clipped where the floor wall / cover / spring rod are) and run full height to the frame/beam; screw holes 3.0 x 11.6 deep (was 2.8 x 7.2). Old 3 parts not needed."
+70,Dock_clip_B1,Pro_Dock_clip_B1.stl,PLA Pro,"base down, as drawn",none,0.1,6.6x5x6.7,"glue on the right beam top at x 64.7-71.3, front edge y 61"
+71,Sonar_platform v19,Basic_Sonar_platform_v19.stl,PLA Basic,hub (horn pocket) down,TREE supports under the 2 side wings,21.7,62x44.4x22.5,"rev C.18 (3 Dec): ONE part = old platform v18 + 11 mm hub (no separate spacer). Hub bottom = horn pocket (same as v18 underside), 2.2 screw hole + 7 mm screwdriver hole from the top, front channel for the sonar wires. REPRINT. Print hub down, TREE supports under the 2 side wings only."
+72,BO_cap_R,Basic_BO_cap_R.stl,PLA Basic,text up,none,9.1,68.1x50.2x40.3,"rev C.6 (304): NEW IR column + shelf (IR board sits on it, 2 pins + Cap_IR on top). Prints cap flat on the bed, column up, no supports (45 deg flare). Not printed yet"
+73,BO_cap_L,Basic_BO_cap_L.stl,PLA Basic,text up,none,3.8,68.1x50.2x2.6,
+74,Cover_X,Basic_Cover_X.stl,PLA Basic,on its long side,none,2.4,151.6x12.4x10.4,"rev C.7 (305): 2 notches 8 x 3 mm at the front edge near each end (x 68-76.5, y -12.5..-15.9) for the pod feet - reprint, or cut your old one"
+75,ESC_air_tree,Basic_ESC_air_tree.stl,PLA Basic,glue flange flat (slicer: Lay on face),TREE supports,2.5,69.5x43.9x37,
+76,BMS_cap,Basic_BMS_cap.stl,PLA Basic,roof down,none,2.0,65.5x26.5x4.7,
+77,Cover_R,Basic_Cover_R.stl,PLA Basic,flip upside down,none,1.6,155x10.4x4.2,rev C.13 (311): 2 gaps cut (y -50..-42 and 48..56) for the wire-bridge chimneys - now 3 pieces; or cut your old cover
+78,Cover_L,Basic_Cover_L.stl,PLA Basic,flip upside down,none,1.6,155x10.4x4.2,rev C.13 (311): 2 gaps cut for the wire-bridge chimneys - now 3 pieces; or cut your old cover
+79,Sonar_top_cap,Basic_Sonar_top_cap.stl,PLA Basic,flip upside down,none,1.7,61x8.1x6.5,
+80,Exhaust_grille,Basic_Exhaust_grille.stl,PLA Basic,as drawn (bottom down),none,0.7,22x22x1.5,
+81,Battery_separator,Basic_Battery_separator.stl,PLA Basic,flat on its side,none,0.7,57x14.5x1,
+82,Wire_bridge_R,Basic_Wire_bridge_R.stl,PLA Basic,"upside down (open top of the trough on the bed, chimneys up)",none,3.2,106x26.6x10.5,"rev C.13 (311): NEW - wire trough over the motor (3.8 x 9 inside), chimneys drop into the side channel at y -46 and y +52"
+83,Wire_bridge_L,Basic_Wire_bridge_L.stl,PLA Basic,"upside down (open top of the trough on the bed, chimneys up)",none,3.2,106x26.6x10.5,rev C.13 (311): NEW - wire trough over the motor (mirror)
+84,Floor1_RL,Basic_Floor1_RL.stl,PLA Basic,as drawn (floor down),none (short bridges),47.4,124.7x117x67.6,"rev C.7 (305): the 2 pod screws at the seam moved fully into this plate (y -12.3 / -12.8, full countersinks); cross-channel front wall opened x 68-76 for the pod foot; rear castor seat shim 0.5 (castor now touches the floor); C.4 (302): rear key mouth closed fully at the castor (z21-25, wall 0.65-2.1, castor flange overlaps 1.2 mm - trim flange); C.3 (301): wire exit slots in channel walls; C.2 (300): new thin side-key pocket + rear pocket closed again, DC jack holder fused to wall + open top, pedestal z19.0, slivers fixed; KCD4 hole kept"

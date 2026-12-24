@@ -1,0 +1,7 @@
+# Your real WiFi details - never commit these
+secrets.h
+# Arduino / OS junk
+build/
+*.bin
+.DS_Store
+Thumbs.db
