@@ -8,12 +8,12 @@
 
 </div>
 
-Chitti is a Roomba-style robot vacuum I designed, printed, wired and programmed myself for a 1,050 sq ft home. It had to cope with:
+Chitti is a Roomba-style robot vacuum I developed and built for a 1,050 sq ft home. It had to cope with:
 - polished black granite floors;
 - long dog hair;
 - a tight budget.
 
-Every subsystem is my own work: the mechanical design, the air path, the electronics, the power system and the firmware. Each one was checked with measurements before it went into the robot.
+I led every subsystem: the mechanical design, the air path, the electronics, the power system and the firmware. Each one was checked with measurements before it went into the robot.
 
 ## At a glance
 
@@ -67,7 +67,7 @@ Both are on the fix list below.
 
 **Designed for 3D printing:**
 - **Prints on a small printer.** Every part is under 180 mm. The body is split into 4 floor quarters and 4 cover quarters, joined with printed bow-tie keys (no screws in the seams).
-- **Fits tuned from measurements, not guesses.** The printed side keys were loose: I measured 0.35 mm per side, offset the key faces by 0.22 mm and got 0.13 mm. The press-fit keys went from a 0.14 mm gap to 0.07 mm. Each change is recorded in the BOM revision log.
+- **Fits tuned from measurements, not guesses.** The printed side keys were loose: I measured 0.35 mm per side, the key faces were offset by 0.22 mm, and the gap came down to 0.13 mm. The press-fit keys went from a 0.14 mm gap to 0.07 mm. Each change is recorded in the BOM revision log.
 - **Air-path parts print without supports,** because support scars would roughen the airflow surfaces.
 - **The bin lid latches were checked by sweeping their full motion in CAD,** not just at the closed position. They swing on a printed Ø4 mm hinge pin. The sweep gave:
   - 0.15 mm clamp when closed;

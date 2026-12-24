@@ -1,4 +1,4 @@
-import math, sys
+import math, os, sys
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
@@ -6,7 +6,8 @@ from matplotlib.patches import Rectangle, Polygon, FancyBboxPatch, Ellipse, Circ
 
 RED, BLK, ORG, YEL, PUR = "#d62728", "#222222", "#ff7f0e", "#d4a500", "#8e44ad"
 BLU, GRN, CYN, BRN, GRY, PNK = "#1f63c6", "#2e8b3a", "#0e9aa7", "#8b5a2b", "#888888", "#d6337a"
-OUT = "/home/claude/wiring/"
+OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "wiring_out") + os.sep   # pictures are written here
+os.makedirs(OUT, exist_ok=True)
 
 # ---------------- ESP32 pins (board pins-up, USB to the rear; bin row = VIN row) ----------------
 def kpin(k): return -24.5 + 2.54 * k

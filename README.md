@@ -15,7 +15,7 @@
 
 </div>
 
-I designed and built two machines end to end: the CAD, the 3D-printed mechanics, the electronics and power, the firmware, and the test rigs that prove they work.
+I led two machines from idea to working hardware: the CAD, the 3D-printed mechanics, the electronics and power, the firmware, and the test rigs that prove they work.
 
 Each one is documented the way a product would be:
 - requirements;
