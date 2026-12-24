@@ -25,6 +25,35 @@ Silent clips. Click a preview to open the full video.
 
 Those are the next things to fix.
 
+## Build progress
+<p>
+  <img src="photos/build_floor_parts_before_assembly.jpg" width="32%" alt="Printed floor parts before assembly">
+  <img src="photos/build_base_during_assembly.jpg" width="32%" alt="Base during assembly">
+</p>
+
+- **Left:** the printed floor quarters before assembly. They are joined with small printed bow-tie keys (no screws in the seams), with an earlier base and its wiring behind.
+- **Right:** the base during assembly: wheel pods with the N20 drive motors, the side-brush motors, the servo stand for the sonar turret, the battery cradle, and the power switch and charging jack.
+
+## Suction test rig: measuring the pressure
+<img src="photos/suction_test_rig_manometer.jpg" width="32%" align="right" alt="Suction test rig with water manometer">
+
+Before the suction module went into the robot, each impeller and housing design was tested on a separate printed rig:
+1. The blower housing is closed with a cone lid ending in a barbed spigot.
+2. A clear tube runs from the spigot to a **water U-tube manometer**.
+3. With the inlet sealed, the blower pulls the water up the tube. The height difference is the suction pressure: 1 cm of water = 98 Pa, so 10 cm ≈ 1 kPa.
+
+| Set-up (100 % throttle) | Water column | Suction |
+|---|---|---|
+| First 70 mm open impeller | 28 cm | ≈ 2.75 kPa |
+| Impeller v2 in an improved test housing | 29.5 cm | ≈ 2.89 kPa |
+| Closed impeller with a seal at the eye | **35 cm** | **≈ 3.43 kPa** |
+
+What the rig taught us:
+- **The seal mattered, not the shroud.** Closing the impeller alone gained almost nothing; the seal at the impeller eye was worth about 5 cm (+17 %).
+- **Speed limits sealed suction.** Sealed suction is set mainly by how fast the impeller spins (pressure grows with rpm²). The next gains therefore have to come from more motor speed, not more blades.
+
+<br clear="right">
+
 ## What's inside
 
 | System | Parts | Notes |

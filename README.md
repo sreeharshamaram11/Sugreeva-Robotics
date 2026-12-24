@@ -17,7 +17,7 @@ Everything here is designed in Fusion 360, 3D printed on a Bambu A1 mini, wired 
 
 A Roomba-style robot vacuum designed and built from zero for a granite-floored home with two dogs.
 - **Body:** 84 printed parts.
-- **Suction:** a brushless blower with a printed closed impeller and volute.
+- **Suction:** a brushless blower with a printed closed impeller and volute, tested on a printed rig with a water manometer: up to 35 cm of water (≈ 3.4 kPa) sealed suction.
 - **Sensing:** a sonar turret that sweeps ±40°, gyro + wheel-encoder position tracking, bumpers, and a floor sensor.
 - **Room recognition:** reads door tape codes and compares a WiFi "fingerprint" of every network it can hear.
 - **Firmware:** a watchdog, saved calibration and health checks.
