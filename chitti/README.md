@@ -16,6 +16,15 @@ Silent clips. Click a preview to open the full video.
 | [![Suction test](videos/chitti_suction_module_test.gif)](videos/chitti_suction_module_test.mp4) | [![Driving](videos/chitti_drive_maya_2.gif)](videos/chitti_drive_maya_2.mp4) | [![With the dogs](videos/chitti_drive_maya.gif)](videos/chitti_drive_maya.mp4) | [![Electronics](videos/chitti_v2_electronics.gif)](videos/chitti_v2_electronics.mp4) |
 | **Suction module test:** the printed blower module picking up rice | **Early Chitti driving** on the granite floor (and Maya the husky checking it out) | **Early Chitti driving** with the dogs around | **Electronics** of an earlier version running, before the suction module and top cover |
 
+### Floor test run (a test, not the final version)
+[![Floor test run with rice](videos/chitti_rice_test_run.gif)](videos/chitti_rice_test_run.mp4)
+
+**Floor test, December 2026.**
+- **Worked:** Chitti sucked up all the rice.
+- **Didn't work yet:** some hair stayed stuck in a corner, and the bumpers kept it from reaching some of the trash.
+
+Those are the next things to fix.
+
 ## What's inside
 
 | System | Parts | Notes |
