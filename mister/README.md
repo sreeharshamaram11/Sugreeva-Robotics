@@ -1,16 +1,57 @@
+<div align="center">
+
 # Garden Mister: a WiFi plant mister that can't run dry
 
-A 12 V pump sprays a fine mist over the garden through 20 fogger nozzles. An ESP8266 switches it through a relay, so it can be turned on from a phone, a button or the Serial Monitor. A safety timer always turns it off. **Version 2** adds an ultrasonic water-level sensor on the tank: the pump stops before the tank runs dry and stays locked until it is refilled.
+**ESP8266 · C++ · relay-switched 12 V pump · ultrasonic level sensing · fail-safe interlock · screwless printed enclosure**
 
-It was the first permanent install of Sugreeva Robotics, built on a cheap dedicated board so the learning Arduino stays free for experiments.
+</div>
 
-## See it run
-Silent clips. Click a preview to open the full video.
+<table>
+<tr>
+<td width="50%" align="center"><a href="videos/mister_prototype_bench.mp4"><img src="videos/mister_prototype_bench.gif" width="250" alt="Bench prototype"></a></td>
+<td width="50%" align="center"><a href="videos/mister_box_running.mp4"><img src="videos/mister_box_running.gif" width="250" alt="Mister in its printed box"></a></td>
+</tr>
+<tr>
+<td align="center"><b>Bench prototype:</b> the ESP8266 switches the relay. The blue light stays on while the pump runs, and the 10 s test timer stops it by itself.</td>
+<td align="center"><b>In its printed box:</b> switched on, the box light shows the pump is running, and it stops by itself after the test time.</td>
+</tr>
+</table>
 
-| | |
+A 12 V diaphragm pump sprays a fine mist over the garden through 20 fogger nozzles. An ESP8266 switches the pump through a relay, from a phone page, a push button or the Serial Monitor, and a safety timer always turns it off.
+
+**Version 2** adds an ultrasonic water-level sensor on the tank:
+- the pump stops before the tank runs dry;
+- it stays locked until the tank is refilled.
+
+The level check is fail-safe: if the sensor stops answering, the pump locks off too.
+
+## At a glance
+
+| Spec | Garden Mister v2 |
 |---|---|
-| [![Bench prototype](videos/mister_prototype_bench.gif)](videos/mister_prototype_bench.mp4) | [![In its box](videos/mister_box_running.gif)](videos/mister_box_running.mp4) |
-| **Bench prototype:** the ESP8266 switches the relay, the blue light stays on while the pump runs, and the 10 s test safety timer turns it off by itself. | **In its printed box:** switched on, the box light shows the pump is running, and it stops by itself after the test time. |
+| **Controller** | ESP8266 NodeMCU, about 540 lines of C++ ([code](firmware/garden_mister_esp8266/garden_mister_esp8266.ino), [walkthrough](firmware/garden_mister_esp8266/garden_mister_explained.md)) |
+| **Pump and nozzles** | 12 V, 3.5 A diaphragm pump and 20 low-pressure foggers: about 4.4 bar and 2.45 L/min together |
+| **Inputs** | phone web page, debounced push button, serial commands. All go through one `setPump()` function, so they behave the same and every switch is logged |
+| **Safety** | 3-minute auto-off; a water-level interlock with hold times (2 s to stop, 3 s to restart) and 3 cm of hysteresis; sensor fault → pump locked |
+| **Level sensing** | HC-SR04 pinged 10 times a second, median of the last 5, valid range 3–250 cm; tank settings saved in EEPROM with a checksum |
+| **Enclosure** | printed and screwless: a hinge pin, 2 cantilever snap latches and 15 snap-in wire clips |
+
+### Water-level interlock
+
+```mermaid
+stateDiagram-v2
+    [*] --> Starting : power on or sensor re-enabled
+    Starting --> OK : level above min for 1 s
+    Starting --> Low : level below min for 1 s
+    OK --> Low : below min for 2 s
+    Low --> OK : at least min + 3 cm for 3 s
+    OK --> Fault : no good reading for 3 s
+    Low --> Fault : no good reading for 3 s
+    Starting --> Fault : no good reading for 3 s
+    Fault --> Starting : good readings again
+```
+
+The pump can run only in **OK**. In **Low** and **Fault** it is switched off and locked, and the board LED shows why: slow blink = tank low, fast blink = sensor fault.
 
 ## What it does
 - **3 ways to switch it:**

@@ -1,5 +1,5 @@
 // =====================================================================
-//  Sugreeva Robotics · Mapper v1 · DRIVE + SONAR + BUMPERS + ENCODERS
+//  Mapper v1 · DRIVE + SONAR + BUMPERS + ENCODERS
 //  Board: ESP32 Dev Module.   Library needed: "ESP32Servo" (Kevin Harrington)
 //
 //  Phone page:
@@ -179,7 +179,7 @@ const char PAGE[] PROGMEM = R"rawliteral(
  canvas{width:100%;max-width:440px;background:#06100a;border-radius:12px;margin-top:6px}
  #scan{font-size:18px;padding:12px 22px;border:none;border-radius:12px;background:#1d4fa0;color:#fff;margin-top:8px}
 </style></head><body>
-<h1>Sugreeva Mapper</h1><div id="st">Hold an arrow to drive</div>
+<h1>Mapper</h1><div id="st">Hold an arrow to drive</div>
 <div class="pad">
  <span></span><button id="F">&#9650;</button><span></span>
  <button id="L">&#9664;</button><button id="S">STOP</button><button id="R">&#9654;</button>
@@ -269,8 +269,8 @@ void startWiFi() {
   Serial.println();
   if (WiFi.status() == WL_CONNECTED) { Serial.print("Open on your phone:  http://"); Serial.println(WiFi.localIP()); }
   else {
-    WiFi.mode(WIFI_AP); WiFi.softAP("Sugreeva-Mapper", "12345678");
-    Serial.println("Home WiFi not found. Join 'Sugreeva-Mapper' (12345678), open http://192.168.4.1");
+    WiFi.mode(WIFI_AP); WiFi.softAP("Mapper-Robot", "12345678");
+    Serial.println("Home WiFi not found. Join 'Mapper-Robot' (12345678), open http://192.168.4.1");
   }
 }
 
@@ -289,7 +289,7 @@ void setup() {
 
   Serial.begin(115200);
   delay(200);
-  Serial.println("\nSugreeva Mapper - drive + sonar");
+  Serial.println("\nMapper - drive + sonar");
 
   scanner.setPeriodHertz(50);
   scanner.attach(SERVO_PIN, 500, 2400);

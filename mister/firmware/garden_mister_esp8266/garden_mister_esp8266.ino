@@ -1,5 +1,5 @@
 // =====================================================================
-//  Sugreeva Robotics · Garden Mister v2  (24 Dec 2026)
+//  Garden Mister v2  (24 Dec 2026)
 //  Board: ESP8266 NodeMCU  (Arduino IDE: Tools > Board > "NodeMCU 1.0 (ESP-12E Module)")
 //
 //  A 12 V pump sprays mist through 20 fogger nozzles. The ESP8266 switches it with a relay.
